@@ -6,7 +6,7 @@ This repository adheres to standard open-source community guidelines for the eth
 
 ## 1. Scope & Core Principle
 
-This policy applies to all contributions, code, documentation, and issues submitted to `rtkelly-labs/Iceberg.NET`.
+This policy applies to all contributions, code, documentation, and issues submitted to `umbound/Lake.NET`.
 
 ### 🔑 The Core Principle: Human Accountability
 **The human contributor or maintainer is 100% accountable for all submitted work.** 

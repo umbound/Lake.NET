@@ -1,6 +1,6 @@
 # Parquet.SourceGenerator as an Iceberg write path
 
-[rtkelly-labs/Parquet.SourceGenerator](https://github.com/rtkelly-labs/Parquet.SourceGenerator) emits
+[umbound/Parquet.SourceGenerator](https://github.com/umbound/Parquet.SourceGenerator) emits
 zero-reflection, AOT-safe Parquet serializers for C# models at compile time, on top of Parquet.Net 6. For Iceberg
 that is attractive: C# producers already have typed models, and a generated writer is faster and allocates less
 than both reflection serializers and the row-of-objects path in `Iceberg.Net.Data`.
@@ -87,7 +87,7 @@ public partial record Event
 
 ## The patch
 
-**Merged upstream** as [rtkelly-labs/Parquet.SourceGenerator#712](https://github.com/rtkelly-labs/Parquet.SourceGenerator/pull/712)
+**Merged upstream** as [umbound/Parquet.SourceGenerator#712](https://github.com/umbound/Parquet.SourceGenerator/pull/712)
 (`ac2a4fc` on `main`; unreleased until the next tag). `docs/upstream/parquet-sourcegenerator-iceberg-columns.patch` is
 its first commit. Review added two diagnostics:
 - `PARQ023`: the Legacy (Parquet.Net 4.x/5.x) package rejects `FieldId` and local timestamps, because 4.x/5.x has

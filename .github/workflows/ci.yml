@@ -140,14 +140,14 @@ jobs:
         if: failure()
         run: docker compose -f emulation/docker-compose.yml --profile trino --profile polaris --profile gravitino --profile nessie --profile lakekeeper logs --tail 200
 
-  # The estate docs standard (docs/repo-docs.md in rtkelly-labs/foundations). Errors fail the job; set strict to
+  # The estate docs standard (docs/repo-docs.md in umbound/foundations). Errors fail the job; set strict to
   # true once the repository has no warnings.
   docs:
     permissions:
       contents: read
-    uses: rtkelly-labs/foundations/.github/workflows/docs.yml@3e38382711311adc0ea879883e39c3e83f754eb8
+    uses: umbound/foundations/.github/workflows/docs.yml@f7957050f3b30b69d7d1b5b17f20af78f0e07782
     with:
-      foundations-ref: 3e38382711311adc0ea879883e39c3e83f754eb8
+      foundations-ref: f7957050f3b30b69d7d1b5b17f20af78f0e07782
       strict: false
 
   # The one required check. Branch protection matches on this name, so it stays `ci` whatever

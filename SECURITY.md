@@ -8,7 +8,7 @@
 
 ## Reporting a Vulnerability
 
-We take the security of `rtkelly-labs/Iceberg.NET` seriously. If you believe you have found a security vulnerability, please report it responsibly:
+We take the security of `umbound/Lake.NET` seriously. If you believe you have found a security vulnerability, please report it responsibly:
 
 1. **Do NOT open a public GitHub issue.**
 2. Report vulnerabilities privately via **GitHub private vulnerability reporting** on the repository, or email the maintainer at `ryan@ryankelly.dev`.
