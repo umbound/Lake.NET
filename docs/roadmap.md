@@ -187,12 +187,12 @@ Runs when dispatched in `.github/workflows/mutation.yml` (Puffin, and Core's tra
    verified), PyIceberg reading a null `list<struct>` as empty ([drafted](upstream/pyiceberg-null-list-of-struct.md)), Gravitino
    misattributing deletion vectors in scan plans ([drafted](upstream/gravitino-dv-references.md))
    (the Parquet.SourceGenerator Iceberg columns, field IDs, local timestamps and INT32 dates, were merged as
-   [#712](https://github.com/rtkelly-labs/Parquet.SourceGenerator/pull/712); bump the test pin from 0.0.3 once a
+   [#712](https://github.com/umbound/Parquet.SourceGenerator/pull/712); bump the test pin from 0.0.3 once a
    release carries them; [gaps](parquet-sourcegenerator.md)).
 
 ## Repository split
 
-Completed in October 2026: the project lives in `rtkelly-labs/Iceberg.NET`, with its own SDK pin, build settings,
+Completed in October 2026: the project lives in `umbound/Lake.NET`, with its own SDK pin, build settings,
 tools and CI workflows. Keep the repository self-contained; code must not reference the original parent repository.
 
 ## Open questions

@@ -39,10 +39,10 @@ var rows = await TableScan.ReadAllAsync(table);
 
 ## Documentation
 
-- [README](https://github.com/rtkelly-labs/Iceberg.NET#readme), what works today
-- [Documentation index](https://github.com/rtkelly-labs/Iceberg.NET/tree/main/docs)
-- [Spec coverage](https://github.com/rtkelly-labs/Iceberg.NET/blob/main/docs/spec-coverage.md)
-- [Changelog](https://github.com/rtkelly-labs/Iceberg.NET/blob/main/CHANGELOG.md)
-- [Security policy](https://github.com/rtkelly-labs/Iceberg.NET/blob/main/SECURITY.md)
+- [README](https://github.com/umbound/Lake.NET#readme), what works today
+- [Documentation index](https://github.com/umbound/Lake.NET/tree/main/docs)
+- [Spec coverage](https://github.com/umbound/Lake.NET/blob/main/docs/spec-coverage.md)
+- [Changelog](https://github.com/umbound/Lake.NET/blob/main/CHANGELOG.md)
+- [Security policy](https://github.com/umbound/Lake.NET/blob/main/SECURITY.md)
 
 Licensed under the Apache License 2.0; see the NOTICE file in the package for attributions.

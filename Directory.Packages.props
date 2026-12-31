@@ -6,7 +6,7 @@
     <PackageVersion Include="ParquetSharp" Version="25.0.1.1" />
     <!-- Puffin blob codec (zstd); lz4 is not implemented -->
     <PackageVersion Include="ZstdSharp.Port" Version="0.8.6" />
-    <!-- Interop target: rtkelly-labs/Parquet.SourceGenerator (Roslyn generator over Parquet.Net), used only by tests -->
+    <!-- Interop target: umbound/Parquet.SourceGenerator (Roslyn generator over Parquet.Net), used only by tests -->
     <PackageVersion Include="Parquet.SourceGenerator" Version="0.0.3" />
     <PackageVersion Include="Parquet.Net" Version="6.1.0" />
     <!-- netstandard2.0 build of Core/Avro: language-feature polyfills and the BCL pieces netstandard2.0 lacks -->

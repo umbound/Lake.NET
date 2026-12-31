@@ -2,7 +2,7 @@
 
 [Renovate](https://docs.renovatebot.com/) opens pull requests that update pinned versions. The configuration is
 [`.github/renovate.json5`](../.github/renovate.json5). PRs come from Mend's hosted Renovate GitHub App, installed
-across `rtkelly-labs` (decided 2026-10-28). The same configuration also runs locally as a plain command-line tool,
+across `umbound` (decided 2026-10-28). The same configuration also runs locally as a plain command-line tool,
 for dry runs. This page covers what it manages, the rules it follows, and how to run it.
 
 ## What it manages
@@ -66,7 +66,7 @@ Paket was considered and rejected:
 
 ## Running it
 
-**PRs: the hosted app.** Mend's Renovate GitHub App (free) is installed on the `rtkelly-labs` organisation. It reads
+**PRs: the hosted app.** Mend's Renovate GitHub App (free) is installed on the `umbound` organisation. It reads
 `.github/renovate.json5` from the default branch, so this repository starts receiving PRs once that file is on
 `main`. A repository without a config gets an onboarding PR first. Things to know:
 

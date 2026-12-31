@@ -1,6 +1,6 @@
 // Renovate: dependency update PRs for this repository (docs/dependencies.md), opened by Mend's hosted Renovate app.
-// The generic rules are meant to move into a shared preset (rtkelly-labs/renovate-config) used by every
-// rtkelly-labs repository; until then they live here.
+// The generic rules are meant to move into a shared preset (umbound/renovate-config) used by every
+// umbound repository; until then they live here.
 {
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
   extends: [

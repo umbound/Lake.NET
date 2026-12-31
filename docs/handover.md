@@ -1,7 +1,7 @@
 # Handover
 
 Iceberg.NET is a self-contained .NET implementation of Apache Iceberg, maintained in
-[`rtkelly-labs/Iceberg.NET`](https://github.com/rtkelly-labs/Iceberg.NET). The repository split, .NET 10 migration
+[`umbound/Lake.NET`](https://github.com/umbound/Lake.NET). The repository split, .NET 10 migration
 and initial hardening are complete. Start with [AGENTS.md](../AGENTS.md), then [roadmap.md](roadmap.md) for delivery
 and verification plans. Check GitHub for current branches, pull requests and CI results.
 
@@ -31,7 +31,7 @@ server remains unpublished by choice; its storage-location checks are implemente
 To release:
 
 1. Finish open pull requests before cutting a new version in a pull request.
-2. Configure NuGet trusted publishing for repository `rtkelly-labs/Iceberg.NET`, workflow `release.yml`,
+2. Configure NuGet trusted publishing for repository `umbound/Lake.NET`, workflow `release.yml`,
    environment `release`. The login user is `NUGET_USER`, or `rtk_13` when that secret is absent.
 3. After merging the cut, dispatch `.github/workflows/release.yml` from `main` with its default `dry_run=true`.
    Check that exactly the seven packages above are packed and that the commit's `ci` check passed. Dry runs
@@ -41,7 +41,7 @@ To release:
 ## How changes land
 
 Changes go through pull requests with linear history and squash merges; delete the feature branch after merging.
-Push and merge only in `rtkelly13` or `rtkelly-labs` repositories. Rebase onto `main` before merging.
+Push and merge only in `rtkelly13` or `umbound` repositories. Rebase onto `main` before merging.
 
 The required check is `ci`, which aggregates `unit`, `cross-engine` and `regression`. CI runs for pull requests,
 merge queue entries and pushes to `main`. Auto-merge may be enabled with `gh pr merge N --squash --auto`.

@@ -268,7 +268,7 @@ Do not claim complete default-write semantics until it is fixed and cross-engine
 
 ### Enabling the server Spark tests exposed a Docker ownership issue (F03)
 
-[CI run 40384002348](https://github.com/rtkelly-labs/Iceberg.NET/actions/runs/40384002348) ran the formerly skipped
+[CI run 40384002348](https://github.com/umbound/Lake.NET/actions/runs/40384002348) ran the formerly skipped
 Spark cases after the jar-path correction. `Spark_and_the_dotnet_client_share_tables_through_the_server` failed with
 `UnauthorizedAccessException` when the host read a Spark-written position-delete file. Spark ran as root inside
 Docker. The other three Spark cases no longer skipped. The server result was 153 passed, one failed and one
